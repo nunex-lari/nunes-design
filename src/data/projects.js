@@ -1,5 +1,4 @@
 // Projetos do portfólio. Na etapa do Firebase, estes dados passam a vir do painel /admin.
-// Projetos com `exemplo: true` são provisórios e saem antes da publicação.
 // Galeria: grupo 1 aparece depois do desafio, 2 depois do processo e 3 depois do resultado.
 // Padrão para projetos novos: mockups no grupo 3, como resultado (o Trick Crochê é exceção).
 
@@ -70,42 +69,6 @@ export const projetos = [
       { src: macloPlaca, alt: 'Placa redonda de madeira com o logo do Macló Brechó na fachada', largura: 'metade', grupo: 3 },
       { src: macloCartoes, alt: 'Cartões de visita verde e rosa com o padrão de pétalas do crisântemo', largura: 'metade', grupo: 3 },
     ],
-  },
-  {
-    slug: 'studio-mova',
-    exemplo: true,
-    titulo: 'Studio Mova',
-    cliente: 'Mova Pilates',
-    categoria: 'Social Media',
-    ano: '2026',
-    cor: 'faisca',
-    resumo:
-      'Sistema de posts e templates para um estúdio de pilates que precisava de constância no Instagram sem depender de designer toda semana.',
-    entregas: ['Grade de posts', 'Templates editáveis', 'Destaques', 'Guia de uso'],
-    desafio:
-      'O estúdio postava pouco porque cada peça levava horas para ficar pronta. O objetivo era criar um visual reconhecível que a própria equipe conseguisse alimentar.',
-    processo:
-      'Mapeei os tipos de conteúdo que mais se repetiam (aulas, dicas, depoimentos, avisos) e desenhei um módulo para cada um, com regras claras de cor, foto e texto.',
-    resultado:
-      'Vinte templates editáveis, uma grade organizada e uma frequência de postagens que dobrou nos primeiros dois meses.',
-  },
-  {
-    slug: 'revista-quintal',
-    exemplo: true,
-    titulo: 'Revista Quintal',
-    cliente: 'Coletivo Quintal',
-    categoria: 'Editorial',
-    ano: '2025',
-    cor: 'cacau',
-    resumo:
-      'Projeto gráfico de uma revista independente sobre hortas urbanas, com colagens, fotografia e muito respiro.',
-    entregas: ['Projeto gráfico', 'Capa', 'Diagramação', 'Ilustrações em colagem'],
-    desafio:
-      'Organizar textos longos, receitas e guias práticos numa publicação que fosse gostosa de folhear e barata de imprimir.',
-    processo:
-      'Defini um grid de doze colunas com duas famílias tipográficas e criei uma linguagem de colagem a partir de fotos dos próprios leitores e recortes de catálogos antigos de sementes.',
-    resultado:
-      'Uma revista de 64 páginas impressa em duas cores, com uma edição esgotada em três semanas.',
   },
 ]
 

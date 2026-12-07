@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import Reveal, { SplitTitle } from '../components/Reveal'
 import { Polaroid, ProjectCover } from '../components/Collage'
 import { categorias, projetos } from '../data/projects'
+import { whatsappLink } from '../data/site'
 
 export default function Projetos() {
   const [filtro, setFiltro] = useState('Todos')
@@ -57,6 +58,16 @@ export default function Projetos() {
           ))}
         </AnimatePresence>
       </motion.div>
+
+      {lista.length === 0 ? (
+        <motion.div className="empty" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} key={filtro}>
+          <p className="empty__t">Em breve por aqui<span className="accent-dot">.</span></p>
+          <p>Os projetos de {filtro.toLowerCase()} estão sendo organizados. Enquanto isso, me conta o que você precisa.</p>
+          <a className="btn btn--garrafa" href={whatsappLink(`Olá! Quero um orçamento de ${filtro}.`)} target="_blank" rel="noreferrer">
+            pedir orçamento de {filtro.toLowerCase()}
+          </a>
+        </motion.div>
+      ) : null}
     </section>
   )
 }

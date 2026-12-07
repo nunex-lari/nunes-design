@@ -647,3 +647,7 @@ a:hover .polaroid { transform: rotate(0deg) scale(1.015); }
 .case__gallery--two { align-items: start; }
 .case__gallery--one { grid-template-columns: minmax(0, 1fr); justify-items: center; }
 .case__gallery--one > * { width: min(100%, 560px); }
+
+/* Filtro sem projetos */
+.empty { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; max-width: 46ch; padding: 24px 0 40px; }
+.empty__t { font-family: var(--f-display); font-weight: 700; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.035em; line-height: 1; }
