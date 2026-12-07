@@ -1,5 +1,7 @@
 // Projetos do portfólio. Na etapa do Firebase, estes dados passam a vir do painel /admin.
 // Projetos com `exemplo: true` são provisórios e saem antes da publicação.
+// Galeria: grupo 1 aparece depois do desafio, 2 depois do processo e 3 depois do resultado.
+// Os mockups (aplicações da marca) ficam sempre no grupo 3, como resultado.
 
 import trickCapa from '../assets/projetos/trick-croche/capa.webp'
 import trickConceito from '../assets/projetos/trick-croche/conceito.webp'
@@ -36,8 +38,8 @@ export const projetos = [
     resultado:
       'Uma identidade completa, pensada a partir do que o Patrick gosta e do que ele queria transmitir, que funciona do adesivo à sacola e à etiqueta das peças.',
     galeria: [
-      { src: trickAplicacoes, alt: 'Logo aplicado sobre texturas de linha e em uma pessoa usando balaclava de crochê', largura: 'inteira', grupo: 1 },
       { src: trickConceito, alt: 'Construção do logo: agulha de crochê, linhas de crochê e o apelido Trick, com personagens e paleta de cores', largura: 'metade', grupo: 2 },
+      { src: trickAplicacoes, alt: 'Logo aplicado sobre texturas de linha e em uma pessoa usando balaclava de crochê', largura: 'inteira', grupo: 3 },
       { src: trickSacola, alt: 'Sacola de papel kraft com o logo da Trick Crochê e o personagem novelo', largura: 'metade', grupo: 3 },
       { src: trickEtiqueta, alt: 'Etiqueta verde da Trick Crochê com a frase “feito especialmente pra você”', largura: 'metade', grupo: 3 },
     ],
@@ -61,11 +63,11 @@ export const projetos = [
     resultado:
       'Uma marca delicada e cheia de significado, com uma paleta suave e um ícone que se desdobra em padrões na sacola, nos cartões e na placa da loja.',
     galeria: [
-      { src: macloSacola, alt: 'Sacola de papel com o logo do Macló Brechó em rosa', largura: 'metade', grupo: 1 },
-      { src: macloPlaca, alt: 'Placa redonda de madeira com o logo do Macló Brechó na fachada', largura: 'metade', grupo: 1 },
+      { src: macloLogoVerde, alt: 'Versão horizontal do logo em creme sobre fundo verde, com pétalas do crisântemo', largura: 'metade', grupo: 1 },
+      { src: macloPaleta, alt: 'Paleta de cores do Macló Brechó: rosa, azul, creme, lilás, verde, verde-claro, pêssego e azul-claro', largura: 'metade', grupo: 1 },
       { src: macloConceito, alt: 'Conceito da marca: crisântemo branco, a flor da verdade, e o significado do nome Maclóvia', largura: 'metade', grupo: 2 },
-      { src: macloLogoVerde, alt: 'Versão horizontal do logo em creme sobre fundo verde, com pétalas do crisântemo', largura: 'metade', grupo: 2 },
-      { src: macloPaleta, alt: 'Paleta de cores do Macló Brechó: rosa, azul, creme, lilás, verde, verde-claro, pêssego e azul-claro', largura: 'metade', grupo: 3 },
+      { src: macloSacola, alt: 'Sacola de papel com o logo do Macló Brechó em rosa', largura: 'metade', grupo: 3 },
+      { src: macloPlaca, alt: 'Placa redonda de madeira com o logo do Macló Brechó na fachada', largura: 'metade', grupo: 3 },
       { src: macloCartoes, alt: 'Cartões de visita verde e rosa com o padrão de pétalas do crisântemo', largura: 'metade', grupo: 3 },
     ],
   },
