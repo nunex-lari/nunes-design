@@ -109,7 +109,7 @@ export default function Home() {
           </Reveal>
         </div>
         <div className="works">
-          {projetos.map((p, i) => (
+          {projetos.slice(0, 3).map((p, i) => (
             <ProjectRow key={p.slug} projeto={p} index={i} />
           ))}
         </div>
