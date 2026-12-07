@@ -1,7 +1,7 @@
 // Projetos do portfólio. Na etapa do Firebase, estes dados passam a vir do painel /admin.
 // Projetos com `exemplo: true` são provisórios e saem antes da publicação.
 // Galeria: grupo 1 aparece depois do desafio, 2 depois do processo e 3 depois do resultado.
-// Os mockups (aplicações da marca) ficam sempre no grupo 3, como resultado.
+// Padrão para projetos novos: mockups no grupo 3, como resultado (o Trick Crochê é exceção).
 
 import trickCapa from '../assets/projetos/trick-croche/capa.webp'
 import trickConceito from '../assets/projetos/trick-croche/conceito.webp'
@@ -38,8 +38,8 @@ export const projetos = [
     resultado:
       'Uma identidade completa, pensada a partir do que o Patrick gosta e do que ele queria transmitir, que funciona do adesivo à sacola e à etiqueta das peças.',
     galeria: [
+      { src: trickAplicacoes, alt: 'Logo aplicado sobre texturas de linha e em uma pessoa usando balaclava de crochê', largura: 'inteira', grupo: 1 },
       { src: trickConceito, alt: 'Construção do logo: agulha de crochê, linhas de crochê e o apelido Trick, com personagens e paleta de cores', largura: 'metade', grupo: 2 },
-      { src: trickAplicacoes, alt: 'Logo aplicado sobre texturas de linha e em uma pessoa usando balaclava de crochê', largura: 'inteira', grupo: 3 },
       { src: trickSacola, alt: 'Sacola de papel kraft com o logo da Trick Crochê e o personagem novelo', largura: 'metade', grupo: 3 },
       { src: trickEtiqueta, alt: 'Etiqueta verde da Trick Crochê com a frase “feito especialmente pra você”', largura: 'metade', grupo: 3 },
     ],
