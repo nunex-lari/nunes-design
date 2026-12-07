@@ -2,8 +2,9 @@ import foto from '../assets/larissa.webp'
 import { Link } from 'react-router-dom'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useEffect, useRef, useState } from 'react'
-import Reveal, { SplitTitle } from '../components/Reveal'
+import Reveal from '../components/Reveal'
 import Stamp from '../components/Stamp'
+import LogoMotion from '../components/LogoMotion'
 import Marquee from '../components/Marquee'
 import { Polaroid, ProjectCover, Tag, Wave } from '../components/Collage'
 import { categorias, projetos } from '../data/projects'
@@ -72,7 +73,10 @@ export default function Home() {
           >
             nunes design — identidade visual &amp; design gráfico
           </motion.p>
-          <SplitTitle className="hero__title" text="Design com personalidade, escuta e direção" accent="." delay={0.25} />
+          <h1 className="hero__title">
+            <span className="sr-only">Nunes Design: design com personalidade, escuta e direção.</span>
+            <LogoMotion delay={250} />
+          </h1>
           <div className="hero__foot">
             <Reveal delay={0.9} y={20} className="hero__lead">
               <p>
