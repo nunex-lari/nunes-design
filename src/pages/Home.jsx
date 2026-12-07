@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react'
 import Reveal, { SplitTitle } from '../components/Reveal'
 import Stamp from '../components/Stamp'
 import Marquee from '../components/Marquee'
-import { Polaroid, ProjectArt, Tag, Wave } from '../components/Collage'
+import { Polaroid, ProjectCover, Tag, Wave } from '../components/Collage'
 import { categorias, projetos } from '../data/projects'
 import { whatsappLink } from '../data/site'
 import CTA from '../components/CTA'
@@ -37,7 +37,7 @@ function ProjectRow({ projeto, index }) {
       <Link to={`/projetos/${projeto.slug}`} className="work__media" aria-label={`Ver projeto ${projeto.titulo}`}>
         <motion.div style={{ y }}>
           <Polaroid tilt={reverse ? 2 : -2}>
-            <ProjectArt projeto={projeto} variant={index} />
+            <ProjectCover projeto={projeto} variant={index} />
           </Polaroid>
         </motion.div>
       </Link>

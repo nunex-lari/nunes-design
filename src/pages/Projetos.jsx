@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import Reveal, { SplitTitle } from '../components/Reveal'
-import { Polaroid, ProjectArt } from '../components/Collage'
+import { Polaroid, ProjectCover } from '../components/Collage'
 import { categorias, projetos } from '../data/projects'
 
 export default function Projetos() {
@@ -44,7 +44,7 @@ export default function Projetos() {
             >
               <Link to={`/projetos/${p.slug}`} className="card__link">
                 <Polaroid tilt={i % 2 ? 1.5 : -1.5} tape={i % 2 === 0}>
-                  <ProjectArt projeto={p} variant={projetos.indexOf(p)} />
+                  <ProjectCover projeto={p} variant={projetos.indexOf(p)} />
                 </Polaroid>
                 <div className="card__meta">
                   <h2 className="card__title">{p.titulo}</h2>

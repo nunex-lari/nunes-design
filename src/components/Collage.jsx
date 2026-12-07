@@ -27,6 +27,21 @@ export function ProjectArt({ projeto, variant = 0, ratio = '4 / 3', label = true
   )
 }
 
+// Capa do projeto: a imagem real quando existe, ou o bloco provisório.
+export function ProjectCover({ projeto, variant = 0, ratio = '4 / 3', fit = 'cover', eager = false }) {
+  if (!projeto.capa) return <ProjectArt projeto={projeto} variant={variant} ratio={ratio} />
+  return (
+    <img
+      className="cover-img"
+      src={projeto.capa}
+      alt={projeto.capaAlt || projeto.titulo}
+      style={{ aspectRatio: ratio, objectFit: fit }}
+      loading={eager ? 'eager' : 'lazy'}
+      decoding="async"
+    />
+  )
+}
+
 export function Polaroid({ children, tilt = -2, tape = true, className = '' }) {
   return (
     <figure className={`polaroid ${className}`} style={{ '--tilt': `${tilt}deg` }}>

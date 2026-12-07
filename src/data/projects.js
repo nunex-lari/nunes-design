@@ -1,28 +1,43 @@
-// Conteúdo PROVISÓRIO. Na etapa 3 estes dados passam a vir do Firebase,
-// cadastrados pelo painel /admin.
+// Projetos do portfólio. Na etapa do Firebase, estes dados passam a vir do painel /admin.
+// Projetos com `exemplo: true` são provisórios e saem antes da publicação.
+
+import trickCapa from '../assets/projetos/trick-croche/capa.webp'
+import trickConceito from '../assets/projetos/trick-croche/conceito.webp'
+import trickEtiqueta from '../assets/projetos/trick-croche/etiqueta.webp'
+import trickAplicacoes from '../assets/projetos/trick-croche/aplicacoes.webp'
+import trickSacola from '../assets/projetos/trick-croche/sacola.webp'
 
 export const categorias = ['Identidade Visual', 'Social Media', 'Impressos', 'Vetorização', 'Editorial']
 
 export const projetos = [
   {
-    slug: 'cafe-raiz',
-    titulo: 'Café Raiz',
-    cliente: 'Café Raiz Torrefação',
+    slug: 'trick-croche',
+    titulo: 'Trick Crochê',
+    cliente: 'Patrick Feitosa',
     categoria: 'Identidade Visual',
     ano: '2026',
     cor: 'garrafa',
+    capa: trickCapa,
+    capaAlt: 'Logo da Trick Crochê em forma de adesivo sobre um tricô creme',
     resumo:
-      'Identidade visual para uma torrefação artesanal que queria sair do lugar-comum do café “rústico” sem perder o calor do produto.',
-    entregas: ['Logotipo', 'Paleta e tipografia', 'Embalagens', 'Manual de marca'],
+      'Identidade visual para uma marca de crochê que queria fugir do óbvio: jovem, divertida e com o próprio crochê dentro do logo.',
+    entregas: ['Logo', 'Conceito', 'Paleta de cores', 'Personagens', 'Aplicações'],
     desafio:
-      'A marca nasceu de uma família de produtores e precisava conversar com um público mais jovem, que compra café especial pela internet, sem parecer distante de quem acompanha a torrefação desde o começo.',
+      'O Patrick faz peças de crochê e queria uma marca com a cara dele. Nada do visual delicado que costuma aparecer nesse ramo: a ideia era passar jovialidade e a personalidade dele em cada aplicação.',
     processo:
-      'Comecei com uma conversa longa sobre a história da família e visitei a torrefação. Daí saíram as palavras-chave do projeto: origem, cuidado e conversa. Testei três caminhos visuais, e o escolhido parte do desenho das curvas de nível da fazenda.',
+      'O nome veio do próprio apelido dele, Trick. Na construção do logo, a agulha e o novelo de linha entram no desenho das letras, então o crochê está dentro da marca, e não só ao lado dela. Para deixar tudo mais leve, criei personagens que acompanham a identidade e dão humor à comunicação.',
     resultado:
-      'Uma identidade flexível, que funciona do selo da embalagem ao perfil no Instagram, e um manual simples para a equipe aplicar sozinha.',
+      'Uma identidade completa, pensada a partir do que o Patrick gosta e do que ele queria transmitir, que funciona do adesivo à sacola e à etiqueta das peças.',
+    galeria: [
+      { src: trickConceito, alt: 'Construção do logo: agulha de crochê, linhas de crochê e o apelido Trick, com personagens e paleta de cores', largura: 'metade', grupo: 1 },
+      { src: trickEtiqueta, alt: 'Etiqueta verde da Trick Crochê com a frase “feito especialmente pra você”', largura: 'metade', grupo: 1 },
+      { src: trickAplicacoes, alt: 'Logo aplicado sobre texturas de linha e em uma pessoa usando balaclava de crochê', largura: 'inteira', grupo: 2 },
+      { src: trickSacola, alt: 'Sacola de papel kraft com o logo da Trick Crochê e o personagem novelo', largura: 'metade', grupo: 2 },
+    ],
   },
   {
     slug: 'studio-mova',
+    exemplo: true,
     titulo: 'Studio Mova',
     cliente: 'Mova Pilates',
     categoria: 'Social Media',
@@ -40,6 +55,7 @@ export const projetos = [
   },
   {
     slug: 'revista-quintal',
+    exemplo: true,
     titulo: 'Revista Quintal',
     cliente: 'Coletivo Quintal',
     categoria: 'Editorial',
