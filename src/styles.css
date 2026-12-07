@@ -60,7 +60,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .display-2 { font-size: clamp(40px, 6.2vw, 92px); }
 .display-2 em, .display-1 em {
   font-style: normal; font-weight: 400; font-family: var(--f-mono); letter-spacing: -0.06em;
-  font-size: .82em;
+  /* DM Mono um pouco maior, para a altura das minúsculas acompanhar a Bricolage */
+  font-size: 1.08em;
 }
 .lead { font-size: clamp(19px, 1.6vw, 23px); line-height: 1.5; max-width: 38ch; }
 .accent-dot { color: var(--faisca); }
