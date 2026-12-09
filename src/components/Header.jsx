@@ -13,11 +13,15 @@ const links = [
 export default function Header() {
   const { pathname } = useLocation()
   const [scrolled, setScrolled] = useState(false)
+  const [pastIntro, setPastIntro] = useState(false)
   const [open, setOpen] = useState(false)
   const darkHero = pathname === '/'
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40)
+    const onScroll = () => {
+      setScrolled(window.scrollY > 40)
+      setPastIntro(window.scrollY > window.innerHeight * 0.6)
+    }
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
@@ -31,10 +35,12 @@ export default function Header() {
     document.body.style.overflow = open ? 'hidden' : ''
   }, [open])
 
+  // Na página inicial o topo mostra só o logo: o menu aparece ao rolar para baixo.
+  const hidden = darkHero && !pastIntro && !open
   const onDark = (darkHero && !scrolled) || open
 
   return (
-    <header className={`header ${scrolled && !open ? 'header--solid' : ''} ${onDark ? 'header--on-dark' : ''}`}>
+    <header className={`header ${scrolled && !open && !hidden ? 'header--solid' : ''} ${onDark ? 'header--on-dark' : ''} ${hidden ? 'header--hidden' : ''}`}>
       <div className="header__inner container">
         <Link to="/" className="header__brand" aria-label="Nunes Design, página inicial">
           <Mark />

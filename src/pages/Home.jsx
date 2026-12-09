@@ -62,21 +62,37 @@ function ProjectRow({ projeto, index }) {
 export default function Home() {
   return (
     <>
+      {/* ABERTURA: só o logo animado, centralizado */}
+      <section className="intro" aria-label="Nunes Design">
+        <LogoMotion className="intro__logo" delay={300} />
+        <a
+          className="intro__cue"
+          href="#inicio"
+          onClick={(e) => {
+            e.preventDefault()
+            document.getElementById('inicio')?.scrollIntoView({ behavior: 'smooth' })
+          }}
+        >
+          <span>role para baixo</span>
+          <svg viewBox="0 0 16 24" aria-hidden="true"><path d="M8 2v18M2 14l6 6 6-6" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
+        </a>
+      </section>
+
       {/* HERO */}
-      <section className="hero">
+      <section className="hero" id="inicio">
         <div className="container hero__inner">
           <motion.p
             className="eyebrow hero__eyebrow"
             initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
             nunes design — identidade visual &amp; design gráfico
           </motion.p>
-          <SplitTitle className="hero__title" text="Design com personalidade, escuta e direção" accent="." delay={0.25} />
-          <LogoMotion className="hero__logo" delay={900} />
+          <SplitTitle className="hero__title" text="Design com personalidade, escuta e direção" accent="." delay={0.25} inView />
           <div className="hero__foot">
-            <Reveal delay={0.9} y={20} className="hero__lead">
+            <Reveal delay={0.6} y={20} className="hero__lead">
               <p>
                 Crio marcas e peças sob medida para negócios que querem ser lembrados. Bonito, funcional e entregue
                 do jeito que foi combinado.
