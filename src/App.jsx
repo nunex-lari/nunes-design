@@ -11,11 +11,22 @@ import Sobre from './pages/Sobre'
 import Contato from './pages/Contato'
 import NotFound from './pages/NotFound'
 
+// Ao trocar de página, volta ao topo. Com âncora (ex.: /#servicos), rola até a seção.
 function ScrollToTop() {
-  const { pathname } = useLocation()
+  const { pathname, hash, key } = useLocation()
   useEffect(() => {
-    window.scrollTo(0, 0)
-  }, [pathname])
+    if (!hash) {
+      window.scrollTo(0, 0)
+      return
+    }
+    let tries = 0
+    const go = () => {
+      const el = document.getElementById(hash.slice(1))
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      else if (tries++ < 20) setTimeout(go, 50)
+    }
+    go()
+  }, [pathname, hash, key])
   return null
 }
 

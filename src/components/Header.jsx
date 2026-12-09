@@ -7,11 +7,12 @@ import { whatsappLink } from '../data/site'
 const links = [
   { to: '/projetos', label: 'projetos' },
   { to: '/sobre', label: 'sobre' },
+  { to: '/#servicos', label: 'serviços', ancora: true },
   { to: '/contato', label: 'contato' },
 ]
 
 export default function Header() {
-  const { pathname } = useLocation()
+  const { pathname, key } = useLocation()
   const [scrolled, setScrolled] = useState(false)
   const [pastIntro, setPastIntro] = useState(false)
   const [open, setOpen] = useState(false)
@@ -29,7 +30,7 @@ export default function Header() {
 
   useEffect(() => {
     setOpen(false)
-  }, [pathname])
+  }, [key])
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : ''
@@ -48,9 +49,15 @@ export default function Header() {
 
         <nav className="header__nav" aria-label="Principal">
           {links.map((l) => (
-            <NavLink key={l.to} to={l.to} className="header__link">
-              {l.label}
-            </NavLink>
+            l.ancora ? (
+              <Link key={l.to} to={l.to} className="header__link">
+                {l.label}
+              </Link>
+            ) : (
+              <NavLink key={l.to} to={l.to} className="header__link">
+                {l.label}
+              </NavLink>
+            )
           ))}
           <a className="btn btn--small btn--faisca" href={whatsappLink()} target="_blank" rel="noreferrer">
             pedir orçamento
@@ -85,10 +92,15 @@ export default function Header() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.15 + i * 0.06 }}
                 >
-                  <NavLink to={l.to} className="mobile-menu__link">
-                    {l.label}
-                    <span className="accent-dot">.</span>
-                  </NavLink>
+                  {(() => {
+                    const L = l.ancora ? Link : NavLink
+                    return (
+                      <L to={l.to} className="mobile-menu__link">
+                        {l.label}
+                        <span className="accent-dot">.</span>
+                      </L>
+                    )
+                  })()}
                 </motion.div>
               ))}
             </nav>

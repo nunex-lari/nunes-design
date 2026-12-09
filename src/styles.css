@@ -240,6 +240,7 @@ a:hover .polaroid { transform: rotate(0deg) scale(1.015); }
    ========================================================================== */
 .hero { background: var(--garrafa); color: var(--creme); padding-top: calc(var(--header-h) + clamp(40px, 8vh, 100px)); }
 /* Abertura: tela cheia só com o logo */
+#servicos { scroll-margin-top: calc(var(--header-h) - 1px); }
 .intro {
   position: relative; min-height: 100vh; min-height: 100svh; background: var(--garrafa); color: var(--creme);
   display: grid; place-items: center; padding: var(--header-h) var(--gutter);

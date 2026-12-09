@@ -9,7 +9,7 @@ export default function Servicos() {
   const [aberto, setAberto] = useState(0)
 
   return (
-    <section className="section container" aria-labelledby="t-servicos">
+    <section id="servicos" className="section container" aria-labelledby="t-servicos">
       <div className="section__head">
         <Reveal as="h2" id="t-servicos" className="display-2">
           O que eu <em>faço</em>
