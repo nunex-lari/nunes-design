@@ -14,6 +14,12 @@ import macloSacola from '../assets/projetos/maclo-brecho/sacola.webp'
 import macloCartoes from '../assets/projetos/maclo-brecho/cartoes.webp'
 import macloPlaca from '../assets/projetos/maclo-brecho/placa.webp'
 import macloConceito from '../assets/projetos/maclo-brecho/conceito.webp'
+import feitosaCapa from '../assets/projetos/feitosa-tapecaria/capa.webp'
+import feitosaPaleta from '../assets/projetos/feitosa-tapecaria/paleta.webp'
+import feitosaElementos from '../assets/projetos/feitosa-tapecaria/elementos.webp'
+import feitosaBeleza from '../assets/projetos/feitosa-tapecaria/beleza-conforto.webp'
+import feitosaCaminhao from '../assets/projetos/feitosa-tapecaria/caminhao.webp'
+import feitosaEtiqueta from '../assets/projetos/feitosa-tapecaria/etiqueta.webp'
 
 export const categorias = ['Identidade Visual', 'Social Media', 'Impressos', 'Vetorização', 'Editorial']
 
@@ -68,6 +74,32 @@ export const projetos = [
       { src: macloSacola, alt: 'Sacola de papel com o logo do Macló Brechó em rosa', largura: 'metade', grupo: 3 },
       { src: macloPlaca, alt: 'Placa redonda de madeira com o logo do Macló Brechó na fachada', largura: 'metade', grupo: 3 },
       { src: macloCartoes, alt: 'Cartões de visita verde e rosa com o padrão de pétalas do crisântemo', largura: 'metade', grupo: 3 },
+    ],
+  },
+  {
+    slug: 'feitosa-tapecaria',
+    titulo: 'Feitosa Tapeçaria',
+    cliente: 'Edmar Feitosa',
+    categoria: 'Identidade Visual',
+    ano: '2026',
+    cor: 'cacau',
+    capa: feitosaCapa,
+    capaAlt: 'Logo da Feitosa Tapeçaria em creme, com letras de assinatura, sobre fundo azul com padrão de poltronas',
+    resumo:
+      'Nova identidade para uma tapeçaria que queria deixar o visual antigo para trás e ganhar presença, com uma marca que parece uma assinatura.',
+    entregas: ['Logo', 'Conceito', 'Paleta de cores', 'Elementos de apoio', 'Aplicações'],
+    desafio:
+      'O Edmar já tinha uma logo, mas ela não acompanhava mais o momento da tapeçaria. Ele queria uma identidade moderna, que aparecesse de verdade nas redes sociais e mostrasse a personalidade do negócio.',
+    processo:
+      'Comecei pela cor preferida dele, o vermelho, e construí a paleta a partir dela: laranja, amarelo e creme trazem calor e energia, e um azul profundo equilibra o conjunto. O logotipo foi desenhado como uma assinatura, como se o Edmar assinasse cada peça que sai da oficina. Para acompanhar a marca, criei ícones de poltronas, cadeiras e sofás que viram padrões e aparecem em todas as aplicações.',
+    resultado:
+      'Uma marca com personalidade e presença, que se reconhece de longe: do caminhão que roda pela cidade à etiqueta costurada no estofado, passando pelos posts nas redes.',
+    galeria: [
+      { src: feitosaPaleta, alt: 'Paleta de cores da Feitosa Tapeçaria: creme, amarelo, laranja, vermelho e azul-marinho', largura: 'metade', grupo: 1 },
+      { src: feitosaBeleza, alt: 'Peça vertical vermelha com padrão de poltronas, a frase “beleza e conforto” e o logo', largura: 'metade', grupo: 1 },
+      { src: feitosaElementos, alt: 'Elementos da marca: ícones de poltrona, cadeira e sofá em creme sobre fundo laranja', largura: 'inteira', grupo: 2 },
+      { src: feitosaCaminhao, alt: 'Caminhão da tapeçaria adesivado com o logo, a faixa vermelha com ícones e os serviços: sofás, cadeiras, colchões e reformas', largura: 'metade', grupo: 3 },
+      { src: feitosaEtiqueta, alt: 'Etiqueta de tecido azul-marinho costurada com o logo da Feitosa Tapeçaria em creme', largura: 'metade', grupo: 3 },
     ],
   },
 ]
