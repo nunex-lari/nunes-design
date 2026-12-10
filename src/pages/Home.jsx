@@ -63,6 +63,11 @@ export default function Home() {
       {/* ABERTURA: só o logo animado, centralizado */}
       <section className="intro">
         <h1 className="sr-only">Nunes Design: design com personalidade, escuta e direção.</h1>
+        <div className="container intro__top">
+          <motion.p className="eyebrow" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }}>
+            nunes design — identidade visual &amp; design gráfico
+          </motion.p>
+        </div>
         <LogoMotion className="intro__logo" delay={300} />
         <a
           className="intro__cue"
