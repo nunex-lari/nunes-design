@@ -2,13 +2,11 @@ import foto from '../assets/larissa.webp'
 import { Link } from 'react-router-dom'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useEffect, useRef, useState } from 'react'
-import Reveal, { SplitTitle } from '../components/Reveal'
-import Stamp from '../components/Stamp'
+import Reveal from '../components/Reveal'
 import LogoMotion from '../components/LogoMotion'
 import Marquee from '../components/Marquee'
 import { Polaroid, ProjectCover, Tag, Wave } from '../components/Collage'
 import { categorias, projetos } from '../data/projects'
-import { whatsappLink } from '../data/site'
 import CTA from '../components/CTA'
 import Servicos from '../components/Servicos'
 
@@ -63,7 +61,8 @@ export default function Home() {
   return (
     <>
       {/* ABERTURA: só o logo animado, centralizado */}
-      <section className="intro" aria-label="Nunes Design">
+      <section className="intro">
+        <h1 className="sr-only">Nunes Design: design com personalidade, escuta e direção.</h1>
         <LogoMotion className="intro__logo" delay={300} />
         <a
           className="intro__cue"
@@ -78,41 +77,10 @@ export default function Home() {
         </a>
       </section>
 
-      {/* HERO */}
-      <section className="hero" id="inicio">
-        <div className="container hero__inner">
-          <motion.p
-            className="eyebrow hero__eyebrow"
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-          >
-            nunes design — identidade visual &amp; design gráfico
-          </motion.p>
-          <SplitTitle className="hero__title" text="Design com personalidade, escuta e direção" accent="." delay={0.25} inView />
-          <div className="hero__foot">
-            <Reveal delay={0.6} y={20} className="hero__lead">
-              <p>
-                Crio marcas e peças sob medida para negócios que querem ser lembrados. Bonito, funcional e entregue
-                do jeito que foi combinado.
-              </p>
-              <div className="hero__ctas">
-                <a className="btn btn--faisca" href={whatsappLink()} target="_blank" rel="noreferrer">
-                  pedir orçamento
-                </a>
-                <Link className="btn btn--ghost-light" to="/projetos">
-                  ver projetos
-                </Link>
-              </div>
-            </Reveal>
-            <Stamp className="hero__stamp" size={150} />
-          </div>
-        </div>
-      </section>
-      <Wave from="garrafa" band="faisca" to="creme" />
-
-      <Marquee items={categorias.map((c) => c.toLowerCase())} />
+      <div id="inicio">
+        <Wave from="garrafa" band="faisca" to="creme" />
+        <Marquee items={categorias.map((c) => c.toLowerCase())} />
+      </div>
 
       {/* PROJETOS */}
       <section className="section container" aria-labelledby="t-projetos">
